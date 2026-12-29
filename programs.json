@@ -1,0 +1,82 @@
+{
+  "groups": [
+    {
+      "name": "Basics",
+      "apps": [
+        {"name": "Firefox", "id": "Mozilla.Firefox", "basic": true},
+        {"name": "Proton Pass for Firefox", "url": "https://addons.mozilla.org/firefox/addon/proton-pass/"},
+        {"name": "7-Zip", "id": "7zip.7zip", "basic": true},
+        {"name": "VLC", "id": "VideoLAN.VLC", "basic": true},
+        {"name": "OnlyOffice", "id": "ONLYOFFICE.DesktopEditors", "basic": true},
+        {"name": "Spotify", "id": "Spotify.Spotify", "basic": true, "user": true},
+        {"name": "LocalSend", "id": "LocalSend.LocalSend", "basic": true},
+        {"name": "LibreOffice", "id": "TheDocumentFoundation.LibreOffice"},
+        {"name": "SumatraPDF", "id": "SumatraPDF.SumatraPDF"}
+      ]
+    },
+    {
+      "name": "Everyday",
+      "apps": [
+        {"name": "Kate", "id": "KDE.Kate"},
+        {"name": "Thunderbird", "id": "Mozilla.Thunderbird"},
+        {"name": "Everything", "id": "voidtools.Everything"},
+        {"name": "EarTrumpet", "id": "File-New-Project.EarTrumpet", "user": true},
+        {"name": "Discord", "id": "Discord.Discord", "user": true},
+        {"name": "Signal", "id": "OpenWhisperSystems.Signal", "user": true},
+        {"name": "Obsidian", "id": "Obsidian.Obsidian"},
+        {"name": "Ente Photos", "id": "ente-io.photos-desktop", "user": true},
+        {"name": "Ente Auth", "id": "ente-io.auth-desktop"},
+        {"name": "Proton VPN", "id": "Proton.ProtonVPN"},
+        {"name": "Proton Drive", "id": "Proton.ProtonDrive", "user": true},
+        {"name": "qBittorrent", "id": "qBittorrent.qBittorrent"},
+        {"name": "nomacs", "id": "nomacs.nomacs"}
+      ]
+    },
+    {
+      "name": "Creative",
+      "apps": [
+        {"name": "Aseprite", "url": "https://www.aseprite.org/download/"},
+        {"name": "Pixelorama", "id": "OramaInteractive.Pixelorama", "user": true},
+        {"name": "Paint.NET", "id": "dotPDN.PaintDotNet"},
+        {"name": "GIMP", "id": "GIMP.GIMP.3"},
+        {"name": "Krita", "id": "KDE.Krita"},
+        {"name": "Inkscape", "id": "Inkscape.Inkscape"},
+        {"name": "Blender", "id": "BlenderFoundation.Blender"},
+        {"name": "Blockbench", "id": "JannisX11.Blockbench", "user": true},
+        {"name": "Kdenlive", "id": "KDE.Kdenlive"},
+        {"name": "HandBrake", "id": "HandBrake.HandBrake"},
+        {"name": "DaVinci Resolve", "url": "https://www.blackmagicdesign.com/products/davinciresolve/"},
+        {"name": "FL Studio", "direct": "flstudio"},
+        {"name": "OBS Studio", "id": "OBSProject.OBSStudio"},
+        {"name": "Audacity", "id": "Audacity.Audacity"}
+      ]
+    },
+    {
+      "name": "Tinkering",
+      "apps": [
+        {"name": "Windows Terminal", "id": "Microsoft.WindowsTerminal", "user": true},
+        {"name": "Git", "id": "Git.Git"},
+        {"name": "Python 3.14", "id": "Python.Python.3.14"},
+        {"name": "Node.js", "id": "OpenJS.NodeJS.LTS"},
+        {"name": "Rust", "id": "Rustlang.Rustup", "user": true},
+        {"name": "Rclone", "id": "Rclone.Rclone", "user": true},
+        {"name": "FFmpeg", "id": "Gyan.FFmpeg", "user": true},
+        {"name": "Termius", "id": "Termius.Termius", "user": true},
+        {"name": "WizTree", "id": "AntibodySoftware.WizTree"},
+        {"name": "Revo Uninstaller", "id": "RevoUninstaller.RevoUninstaller"}
+      ]
+    },
+    {
+      "name": "Gaming",
+      "apps": [
+        {"name": "Steam", "id": "Valve.Steam"},
+        {"name": "itch", "id": "ItchIo.Itch", "user": true},
+        {"name": "Prism Launcher", "id": "PrismLauncher.PrismLauncher", "user": true},
+        {"name": "Modrinth App", "id": "Modrinth.ModrinthApp", "user": true},
+        {"name": "r2modman", "id": "ebkr.r2modman", "user": true},
+        {"name": "Fluffy Mod Manager", "url": "https://www.fluffyquack.com/"},
+        {"name": "Java 25", "id": "EclipseAdoptium.Temurin.25.JDK"}
+      ]
+    }
+  ]
+}
